@@ -1,4 +1,7 @@
 # 環境構築
+
+任意のディレクトリでクローン
+
 > git clone https://github.com/Messiah-KenTanaka/laravel-basser.git
 
 laradockが空なのでオーナーからコピー(オーナーにもらってね)
