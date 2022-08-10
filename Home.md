@@ -50,3 +50,32 @@ laravelディレクトリで
 laravelディレクトリで
 
 > npm run watch-poll
+
+※エラーコード500
+
+laravelディレクトリの.env.exampleをコピー.envを作る
+.envの
+
+> DB_CONNECTION=mysql
+> DB_HOST=127.0.0.1
+> DB_PORT=3306
+> DB_DATABASE=laravel
+> DB_USERNAME=root
+> DB_PASSWORD=
+
+これを
+
+> DB_CONNECTION=pgsql
+> DB_HOST=postgres
+> DB_PORT=5432
+> DB_DATABASE=larasns
+> DB_USERNAME=default
+> DB_PASSWORD=secret
+
+これに変更
+
+※エラー No application encryption key has been specified.
+
+laravelディレクトリで
+
+> php artisan key:generate
