@@ -41,7 +41,12 @@ laradockディレクトリで以下コマンドを実行
 > $ docker-compose exec workspace php artisan migrate
 
 localhostにアクセス
-
+※下記のエラーが出た場合
+Fatal error: require(): Failed opening required '/var/www/html/public/../vendor/autoload.php' (include_path='.:/usr/local/lib/php') in /var/www/html/public/index.php on line 24
 
 laravelディレクトリで
+> composer install
+
+laravelディレクトリで
+
 > npm run watch-poll
