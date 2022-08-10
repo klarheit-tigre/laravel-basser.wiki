@@ -16,9 +16,12 @@ https://zenn.dev/psyles37/scraps/e273a18af17e57
 docker-compose.ymlファイルの
 > volumes:
 >    - ${DATA_PATH_HOST}/postgres:/var/lib/postgresql/data
+
 これを
+
 > volumes:
 >    - ${DATA_PATH_HOST}/postgres:/var/lib/postgresql
+
 これに変更すると起動できる
 
 ### データベースの作成
