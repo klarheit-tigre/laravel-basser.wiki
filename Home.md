@@ -6,6 +6,21 @@
 
 laradockが空なのでオーナーからコピー(オーナーにもらってね)
 
+laradockディレクトリに移動
+
+> $ docker-compose up -d
+
+※dockerのposegres_1のみ起動してもすぐ停止する場合
+https://zenn.dev/psyles37/scraps/e273a18af17e57
+
+docker-compose.ymlファイルの
+> volumes:
+>    - ${DATA_PATH_HOST}/postgres:/var/lib/postgresql/data
+これを
+> volumes:
+>    - ${DATA_PATH_HOST}/postgres:/var/lib/postgresql
+これに変更すると起動できる
+
 ### データベースの作成
 laradockディレクトリで以下コマンドを実行
 > $ docker-compose exec workspace psql -U default -h postgres
@@ -22,3 +37,7 @@ Password for user default:
 laradockディレクトリで以下コマンドを実行
 > $ docker-compose exec workspace php artisan migrate
 
+localhostにアクセス
+ 
+laravelディレクトリで
+> npm run watch-poll
