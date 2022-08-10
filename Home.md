@@ -1,15 +1,15 @@
 # 環境構築
-* git clone https://github.com/Messiah-KenTanaka/laravel-basser.git
+> git clone https://github.com/Messiah-KenTanaka/laravel-basser.git
 
 laradockが空なのでオーナーからコピー(オーナーにもらってね)
 
 ### データベースの作成
 > $ docker-compose exec workspace psql -U default -h postgres
 Password for user default: 
-* secret
-* default=# create database larasns;
-* default=# \q
+> secret
+> default=# create database larasns;
+> default=# \q
 
 ### マイグレーションの実行
-* $ docker-compose exec workspace php artisan migrate
+> $ docker-compose exec workspace php artisan migrate
 
