@@ -5,9 +5,13 @@ laradockが空なのでオーナーからコピー(オーナーにもらって�
 
 ### データベースの作成
 > $ docker-compose exec workspace psql -U default -h postgres
+
 Password for user default: 
+
 > secret
+
 > default=# create database larasns;
+
 > default=# \q
 
 ### マイグレーションの実行
