@@ -7,6 +7,7 @@
 laradockが空なのでオーナーからコピー(オーナーにもらってね)
 
 ### データベースの作成
+laradockディレクトリで以下コマンドを実行
 > $ docker-compose exec workspace psql -U default -h postgres
 
 Password for user default: 
@@ -18,5 +19,6 @@ Password for user default:
 > default=# \q
 
 ### マイグレーションの実行
+laradockディレクトリで以下コマンドを実行
 > $ docker-compose exec workspace php artisan migrate
 
