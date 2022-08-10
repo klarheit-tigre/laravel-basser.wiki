@@ -41,6 +41,7 @@ laradockディレクトリで以下コマンドを実行
 > $ docker-compose exec workspace php artisan migrate
 
 localhostにアクセス
- 
+
+
 laravelディレクトリで
 > npm run watch-poll
