@@ -4,7 +4,7 @@
 laradockが空なのでオーナーからコピー(オーナーにもらってね)
 
 ### データベースの作成
-* $ docker-compose exec workspace psql -U default -h postgres
+> $ docker-compose exec workspace psql -U default -h postgres
 Password for user default: 
 * secret
 * default=# create database larasns;
