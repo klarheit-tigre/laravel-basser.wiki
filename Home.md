@@ -94,3 +94,7 @@ laravelディレクトリの.env.exampleをコピー.envを作る
 laravelディレクトリで
 
 > php artisan key:generate
+
+予備
+google api(グーグルアカウントでログイン機能)
+beit.and.pear@gmail.comでログイン
