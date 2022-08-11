@@ -10,6 +10,13 @@ laradockディレクトリに移動
 
 > $ docker-compose up -d
 
+※postgresが起動できないエラーが出たら
+ターミナルで
+
+> sudo lsof -i :5432
+
+> sodu kill -9 141  
+
 ※dockerのposegres_1のみ起動してもすぐ停止する場合
 https://zenn.dev/psyles37/scraps/e273a18af17e57
 
