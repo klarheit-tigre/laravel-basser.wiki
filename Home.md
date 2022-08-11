@@ -61,6 +61,11 @@ laravelディレクトリで
 
 > npm run watch-poll
 
+↑↑↑
+または,laradockディレクトリで
+> docker-compose exec workspace npm run watch-poll
+
+
 ※エラーコード500
 
 laravelディレクトリの.env.exampleをコピー.envを作る
