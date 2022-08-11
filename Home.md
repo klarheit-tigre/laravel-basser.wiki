@@ -4,7 +4,9 @@
 
 > git clone https://github.com/Messiah-KenTanaka/laravel-basser.git
 
-laradockが空なのでオーナーからコピー(オーナーにもらってね)
+※laradockが空なのでオーナーからコピー(オーナーにもらってね)
+
+※.envもオーナーにもらってね
 
 laradockディレクトリに移動
 
@@ -95,6 +97,8 @@ laravelディレクトリで
 
 > php artisan key:generate
 
-予備
+### 予備
+
 google api(グーグルアカウントでログイン機能)
+
 beit.and.pear@gmail.comでログイン
