@@ -54,6 +54,9 @@ Fatal error: require(): Failed opening required '/var/www/html/public/../vendor/
 laravelディレクトリで
 > composer install
 
+laradockディレクトリで
+> $ docker-compose exec workspace npm install
+
 laravelディレクトリで
 
 > npm run watch-poll
